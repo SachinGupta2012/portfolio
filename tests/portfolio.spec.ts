@@ -135,10 +135,10 @@ test('direct sending preserves failed drafts and only resets on acknowledgement'
     await expect(form.getByRole('button', { name: 'Compose in Gmail' })).toBeVisible()
     await expect(form.getByLabel('Message')).toHaveValue('Hello Sachin! C++')
     await expect(form).not.toContainText('confirm your submission')
-    await expect(form).not.toContainText('accepted for delivery')
+    await expect(form).not.toContainText('Thank you for reaching out. I’ll get back to you as soon as possible.')
   }
   await submit.click()
-  await expect(form.locator('.feedback')).toContainText('accepted for delivery')
+  await expect(form.locator('.feedback')).toContainText('Thank you for reaching out. I’ll get back to you as soon as possible.')
   await expect(form.getByLabel('Name')).toHaveValue('')
   expect(sent).toHaveLength(3)
   for (const value of [

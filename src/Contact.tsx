@@ -196,7 +196,7 @@ export function Contact() {
           </div>
         </fieldset>
         <div aria-live="polite" className="feedback">
-          {status === 'accepted' && 'Thanks! Your message was accepted for delivery.'}
+          {status === 'accepted' && 'Thank you for reaching out. I’ll get back to you as soon as possible.'}
           {status === 'invalid' && 'Please complete all fields.'}
         </div>
       </form>
